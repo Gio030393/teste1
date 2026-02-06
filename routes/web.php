@@ -44,9 +44,13 @@ Route::get('/doutor', App\Livewire\Doutor\DoutorList::class)->middleware(['auth'
 Route::get('/relatoriogeral', RelatorioGeral::class)->middleware(['auth', 'verified'])->name('relatoriogeral');
 Route::get('/inanaman', InanAman::class)->middleware(['auth','verified'])->name('inanaman');
 //---------------------------------------------------------------------------------------------------------------------------
+Route::get('/artigu', App\Livewire\Artikel\ArtikelList::class)->middleware(['auth', 'verified'])->name('artigus');
+Route::get('/artigu/create', App\Livewire\Artikel\ArtikelCreate::class)->middleware(['auth', 'verified'])->name('artigu.renova');
+Route::get('/artigu/{id}/show', App\Livewire\Artikel\ArtikelShow::class)->middleware(['auth', 'verified'])->name('artigu.show');
+//-----------------------------------------------------------------------------------------------------------
+Route::get('/mahasiswa', App\Livewire\Mahasiswa\MahasiswaList::class)->middleware(['auth', 'verified'])->name('mahasiswas');
 
-
-
+//-----------------------------------------------------------------------------------------------------------
 Route::middleware('auth')->group(function () {
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
     Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');

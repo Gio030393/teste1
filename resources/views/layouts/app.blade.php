@@ -44,6 +44,50 @@
             color: white;
             text-align: center;
         }
+
+        .article-body {
+            font-family: 'Inter', sans-serif;
+            color: #444;
+        }
+
+        .btn-white:hover {
+            background-color: #f8f9fa;
+            transform: translateY(-2px);
+            transition: all 0.2s;
+        }
+
+        /* Styling input agar lebih soft */
+        .form-control:focus,
+        .form-select:focus {
+            background-color: #fff !important;
+            box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.1) !important;
+            border: 1px solid #0d6efd !important;
+        }
+
+        /* Mempercantik radio button */
+        .custom-radio .form-check-input:checked {
+            background-color: #0d6efd;
+            border-color: #0d6efd;
+        }
+
+        .form-label {
+            letter-spacing: 0.5px;
+        }
+
+        .x-small {
+            font-size: 0.75rem;
+        }
+
+        .custom-table tbody tr:hover {
+            background-color: rgba(13, 110, 253, 0.02);
+        }
+
+        .btn-check:checked+.btn-outline-primary {
+            background-color: #0d6efd;
+            color: white;
+        }
+      
+
     </style>
     @livewireStyles
 </head>
@@ -157,6 +201,18 @@
                 </a>
             </li>
             <li class="nav-item">
+                <a wire:navigate class="nav-link " href="/mahasiswa">
+                    <i class="bi bi-person-gear"></i>
+                    <span>Mahasiswa</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a wire:navigate class="nav-link " href="/artigu">
+                    <i class="bi bi-person-gear"></i>
+                    <span>Artigu</span>
+                </a>
+            </li>
+            <li class="nav-item">
                 <a wire:navigate class="nav-link " href="/doutor">
                     <i class="bi bi-person-gear"></i>
                     <span>Dadus Doutor</span>
@@ -168,7 +224,7 @@
                     <span>Inan Aman</span>
                 </a>
             </li>
-           
+
             <li class="nav-item">
                 <a class="nav-link collapsed" data-bs-target="#forms-nav" data-bs-toggle="collapse" href="#">
                     <i class="bi bi-journal-text"></i><span>Prosesu-Registu</span><i
@@ -194,7 +250,7 @@
                             <i class="bi bi-circle"></i><span>Relatorio Geral</span>
                         </a>
                     </li>
-                     <li>
+                    <li>
                         <a href="/inanaman">
                             <i class="bi bi-circle"></i><span>Relatorio Inan Aman</span>
                         </a>
